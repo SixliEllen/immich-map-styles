@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "Tianditu Light",
+  "sources": {
+    "tianditu": {
+      "type": "raster",
+      "tiles": [
+        "http://t0.tianditu.gov.cn/DataServer?T=vec_w&x={x}&y={y}&l={z}&tk=c50d2782acb0cc8ce026a06145e76c29",
+        "http://t1.tianditu.gov.cn/DataServer?T=vec_w&x={x}&y={y}&l={z}&tk=c50d2782acb0cc8ce026a06145e76c29",
+        "http://t2.tianditu.gov.cn/DataServer?T=vec_w&x={x}&y={y}&l={z}&tk=c50d2782acb0cc8ce026a06145e76c29",
+        "http://t3.tianditu.gov.cn/DataServer?T=vec_w&x={x}&y={y}&l={z}&tk=c50d2782acb0cc8ce026a06145e76c29"
+      ],
+      "tileSize": 256
+    }
+  },
+  "layers": [
+    {
+      "id": "tianditu-light",
+      "type": "raster",
+      "source": "tianditu",
+      "minzoom": 0,
+      "maxzoom": 18
+    }
+  ]
+}
